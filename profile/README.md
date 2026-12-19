@@ -23,6 +23,7 @@ developed in public, everything included, no telemetry. A non-profit (gUG, in fo
 | [spezado](https://github.com/spezado) | free accounting for everyone – local first, end-to-end encrypted sync, in Rust | preview 0.3 ([spezado.app](https://spezado.app)) |
 | [verkodo](https://github.com/verkodo) | mathematics and law written formally, checked by machine – Lean 4 checks the proofs | early 0.4 ([verkodo.org](https://verkodo.org)) |
 | [birdokulo](https://github.com/birdokulo) | free, self-hosted geocoding from official address data and OpenStreetMap – with a map of its own, in Rust | early 0.1 ([birdokulo.org](https://birdokulo.org)) |
+| [plektaro](https://github.com/plektaro) | a forge where every work comes together – branches, merges and signed approvals, self-hosted, federated or local-first | concept |
 | [falkOSS labs](https://github.com/falkoss-labs) | smaller projects: plugins, tools, forks and experiments | new |
 
 Each project keeps its own organisation, name and design; falkOSS is the home behind them.
