@@ -26,6 +26,9 @@ developed in public, everything included, no telemetry. A non-profit (gUG, in fo
 | [plektaro](https://github.com/plektaro) | a forge where every work comes together – branches, merges and signed approvals, self-hosted, federated or local-first | concept |
 | [falkOSS labs](https://github.com/falkoss-labs) | smaller projects: plugins, tools, forks and experiments | new |
 
+How they fit together: **[stack.falkoss.org](https://stack.falkoss.org)** is an interactive map of the protocols, formats
+and algorithms behind seven of them – each explained, with what is built and what is planned.
+
 Each project keeps its own organisation, name and design; falkOSS is the home behind them.
 
 ### Principles
