@@ -24,7 +24,7 @@ developed in public, everything included, no telemetry. A non-profit (gUG, in fo
 | [verkodo](https://github.com/verkodo) | mathematics and law written formally, checked by machine – Lean 4 checks the proofs | early 0.6 ([verkodo.org](https://verkodo.org)) |
 | [birdokulo](https://github.com/birdokulo) | free, self-hosted geocoding from official address data and OpenStreetMap – with a map of its own, in Rust | early 0.3 ([birdokulo.org](https://birdokulo.org)) |
 | [plektaro](https://github.com/plektaro) | a forge where every work comes together – branches, merges and signed approvals, self-hosted, federated or local-first | in development |
-| [uflosc](https://github.com/uflosc) | one cloud on any hardware – your own machines and rented servers, from a single machine to a provider | in development ([uflosc.org](https://uflosc.org)) |
+| [uflosc](https://github.com/uflosc) | one way to run every machine and every cloud – your own computers, rented servers and cloud providers | in development ([uflosc.org](https://uflosc.org)) |
 | [falkOSS labs](https://github.com/falkoss-labs) | smaller projects: plugins, tools, forks and experiments | new |
 
 How they fit together: **[stack.falkoss.org](https://stack.falkoss.org)** is an interactive map of the protocols, formats
