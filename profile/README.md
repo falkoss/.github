@@ -25,6 +25,8 @@ developed in public, everything included, no telemetry. A non-profit (gUG, in fo
 | [birdokulo](https://github.com/birdokulo) | free, self-hosted geocoding from official address data and OpenStreetMap – with a map of its own, in Rust | early 0.5 ([birdokulo.org](https://birdokulo.org)) |
 | [plektaro](https://github.com/plektaro) | a forge where every work comes together – branches, merges and signed approvals, self-hosted, federated or local-first | early 0.1 ([website](https://plektaro.github.io/website/)) |
 | [uflosc](https://github.com/uflosc) | one way to run every machine and every cloud – your own computers, rented servers and cloud providers | early 0.1 ([uflosc.org](https://uflosc.org)) |
+| [neforgeso](https://github.com/neforgeso) | the library that does not forget – kept by volunteers all over the world, so that nobody can switch it off | in development ([website](https://neforgeso.github.io/website/)) |
+| [konversacio](https://github.com/konversacio) | one address for every conversation – an open protocol for messages as independent as mail | concept ([website](https://konversacio.github.io/website/)) |
 | [falkOSS labs](https://github.com/falkoss-labs) | smaller projects: plugins, tools, forks and experiments | new |
 
 How they fit together: **[stack.falkoss.org](https://stack.falkoss.org)** is an interactive map of the protocols, formats
