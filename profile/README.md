@@ -16,7 +16,7 @@ developed in public, everything included, no telemetry. A non-profit (gUG, in fo
 | Project | What | Status |
 |---|---|---|
 | [omaflake](https://github.com/omaflake) | clean, disposable NixOS and macOS VMs on Mac and Linux | alpha 0.10 ([omaflake.app](https://omaflake.app)) |
-| [kernoid](https://github.com/kernoid) | one core for email, identity and storage – self-hostable, in Rust | pre-release 0.12 ([kernoid.org](https://kernoid.org)) |
+| [kernoid](https://github.com/kernoid) | one core for mail, identity and files – and everything built on it – self-hostable, in Rust | pre-release 0.12 ([kernoid.org](https://kernoid.org)) |
 | [aktujo](https://github.com/aktujo) | your documents, kept safe – end to end: from scan to signature, from one PC to Kubernetes | early 0.10 ([aktujo.org](https://aktujo.org)) |
 | [notenwart](https://github.com/notenwart) | self-hosted sheet music library for music schools, orchestras and ensembles | early 0.2, pilot ([notenwart.app](https://notenwart.app)) |
 | [librotenado](https://github.com/librotenado) | open protocol for accounting data in Europe – spezado is the first implementation | draft 0.27 ([librotenado.org](https://librotenado.org)) |
